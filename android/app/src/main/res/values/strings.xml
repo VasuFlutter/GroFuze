@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Google Sign-In Web Client ID -->
+    <!-- Web Client ID from Google Cloud Console -->
+    <string name="default_web_client_id">798964857312-a88e82joo62vcn8ls9ij9jmsehrehshh.apps.googleusercontent.com</string>
+</resources>
+

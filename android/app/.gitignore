@@ -1,0 +1,4 @@
+# Add this file to your .gitignore to keep your keystore secure
+key.properties
+grofuze-customer-keystore.jks
+

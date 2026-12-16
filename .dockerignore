@@ -1,0 +1,51 @@
+# Flutter build artifacts
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# Test files
+test/
+
+# iOS (not needed for Android build)
+ios/
+
+# Web (not needed for Android build)
+web/
+
+# Linux (not needed for Android build)
+linux/
+
+# macOS (not needed for Android build)
+macos/
+
+# Windows (not needed for Android build)
+windows/
+
+# Coverage
+coverage/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+

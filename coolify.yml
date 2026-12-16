@@ -1,0 +1,18 @@
+# Coolify Configuration for Flutter APK Build
+# This configuration builds the APK and serves it via HTTP
+# The APK will be accessible at: http://your-domain/app-release.apk
+
+version: '3.8'
+
+services:
+  flutter-apk-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    restart: unless-stopped
+    # The container will serve the APK via nginx
+    # Access the APK at: http://your-coolify-domain/app-release.apk
+    # Or visit the homepage for a download page
+

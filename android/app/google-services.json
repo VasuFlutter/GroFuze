@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "798964857312",
+    "project_id": "grofuze",
+    "storage_bucket": "grofuze.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798964857312:android:457b65f9d0056537569385",
+        "android_client_info": {
+          "package_name": "com.grofuze.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtlSmsdEjDMKIOISha39eIc7VbwVNKWc8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798964857312:android:5347ae1df7d9fca0569385",
+        "android_client_info": {
+          "package_name": "com.grofuze.deliveryagent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtlSmsdEjDMKIOISha39eIc7VbwVNKWc8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
